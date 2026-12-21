@@ -1,0 +1,60 @@
+{
+  "name": "dsh-homyak",
+  "version": "0.2.2",
+  "description": "Homyak shows the DeepSeek account balance above Settings in the DeepSeek Harness sidebar — in dollars and yuan, with no chat analysis and no sharing of the balance.",
+  "license": "MIT",
+  "author": "Vadim Yunevich (menhaiez)",
+  "homepage": "https://github.com/menhaiez/dsh-homyak#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/menhaiez/dsh-homyak.git"
+  },
+  "bugs": {
+    "url": "https://github.com/menhaiez/dsh-homyak/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "balance",
+    "sidebar"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "scripts": {
+    "test": "node test-client.mjs",
+    "preview": "node preview-render.mjs preview.html"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

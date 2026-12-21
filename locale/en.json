@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "Homyak",
+    "description": "Homyak shows the DeepSeek account balance above Settings in the sidebar: the main amount plus the same money in the other currency (dollars ↔ yuan). This is the old balance-only plugin: no chat analysis. Click the chip to refresh. The balance is read through the same Platform request the Settings account page uses; the plugin never sends it anywhere or stores it. The USD→CNY rate comes from a public source (open.er-api.com, fallback api.frankfurter.dev) at most once every six hours and is cached locally. Signed out, or on an API-key route, it renders nothing.",
+    "detail": "docs/DETAIL.md"
+  },
+  "ui": {
+    "balance": "Balance",
+    "loading": "Loading balance…",
+    "failed": "Could not read the balance. Click to retry.",
+    "bonus": "Granted",
+    "refresh": "Click to refresh",
+    "rate": "Rate USD→CNY",
+    "rateMissing": "Could not read the USD→CNY rate"
+  }
+}
